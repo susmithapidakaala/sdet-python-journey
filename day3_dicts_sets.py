@@ -27,7 +27,7 @@ executed_set=set(executed)
 unexecuted_set=planned_set - executed_set
 print(f'Unexecuted Test Cases {unexecuted_set}')
 
-#mix
+#QA Triage
 today_results = {
     "login": "PASS",
     "cart": "FAIL",
